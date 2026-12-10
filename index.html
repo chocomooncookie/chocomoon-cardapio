@@ -40,7 +40,7 @@ button,input,textarea,select{font:inherit}button{cursor:pointer}
 
 <style>
 /* Alterações visuais limitadas à capa e aos ícones. */
-.hero{height:auto;aspect-ratio:1024 / 230;background:#4b1b0b url('capa-chocomoon.jpg') center center / 100% 100% no-repeat;padding:0;overflow:hidden}
+.hero{height:auto;aspect-ratio:1512 / 413;background:#4b1b0b url('capa-chocomoon-100g.jpg') center center / 100% 100% no-repeat;padding:0;overflow:hidden}
 .hero::before,.hero::after{content:none!important;display:none!important}
 .ui-icon{width:1.4em;height:1.4em;vertical-align:-.3em;display:inline-block;flex-shrink:0}
 .tab{display:flex;align-items:center;justify-content:center;gap:10px}
@@ -48,7 +48,7 @@ button,input,textarea,select{font:inherit}button{cursor:pointer}
 .group-heading{display:flex;align-items:center;gap:10px}
 .group-heading .ui-icon{width:1.35em;height:1.35em}
 .service-info .ui-icon{width:1.1em;height:1.1em}
-@media(max-width:600px){.hero{aspect-ratio:1024 / 230}.tabs{margin-top:14px}.tab{gap:5px}.tab .ui-icon{width:1.25em;height:1.25em}}
+@media(max-width:600px){.hero{aspect-ratio:1512 / 413}.tabs{margin-top:14px}.tab{gap:5px}.tab .ui-icon{width:1.25em;height:1.25em}}
 </style>
 <style>
 /* Apenas rodapé da sacola e ícone de cookies no menu */
@@ -86,10 +86,10 @@ button,input,textarea,select{font:inherit}button{cursor:pointer}
 const WHATSAPP_LOJA = '5512988590618';
 // Fotos dos produtos na pasta imagens. Não altere os caminhos sem renomear os arquivos.
 const produtos=[
-{id:'classic',cat:'regular',nome:'ChocoMoon Classic',desc:'1 Cookie Tradicional Artesanal de 100 g',preco:18,foto:'imagens/classic.jpg'},
-{id:'duo',cat:'regular',nome:'Duo Moon',desc:'2 Cookies Tradicionais Artesanais de 100 g cada',preco:34,antigo:36,foto:'imagens/duo.jpg'},
-{id:'nutella',cat:'regular',nome:'ChocoMoon Nutella',desc:'1 cookie recheado com Nutella de 100 g',preco:20,foto:'imagens/nutella.jpg'},
-{id:'duo-nutella',cat:'regular',nome:'Duo Moon Nutella',desc:'2 cookies recheados com Nutella de 100 g cada',preco:37,antigo:40,foto:'imagens/duo-nutella.jpg'},
+{id:'classic',cat:'regular',nome:'ChocoMoon Classic',desc:'1 Cookie Tradicional Artesanal de 100 g',preco:18,foto:'imagens/classic-100g.jpg'},
+{id:'duo',cat:'regular',nome:'Duo Moon',desc:'2 Cookies Tradicionais Artesanais de 100 g cada',preco:34,antigo:36,foto:'imagens/duo-100g.jpg'},
+{id:'nutella',cat:'regular',nome:'ChocoMoon Nutella',desc:'1 cookie recheado com Nutella de 100 g',preco:20,foto:'imagens/nutella-100g.jpg'},
+{id:'duo-nutella',cat:'regular',nome:'Duo Moon Nutella',desc:'2 cookies recheados com Nutella de 100 g cada',preco:37,antigo:40,foto:'imagens/duo-nutella-100g.jpg'},
 {id:'coca-lata',cat:'bebidas',nome:'Coca-Cola Original',desc:'Lata 220 ml',preco:5.90,foto:'imagens/coca-lata.jpg'},
 {id:'coca-zero',cat:'bebidas',nome:'Coca-Cola Zero',desc:'Garrafinha PET 200 ml',preco:5.90,foto:'imagens/coca-zero.jpg'},
 {id:'combo-original',cat:'bebidas',nome:'Combo Moon Original',desc:'1 Cookie Tradicional Artesanal 100 g + Coca-Cola Original lata 220 ml',preco:20.50,antigo:23.90,foto:'imagens/combo-original.jpg'},
